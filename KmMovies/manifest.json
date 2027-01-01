@@ -1,0 +1,6 @@
+{
+  "pluginClassName": "com.kmmovies.KMMoviesPlugin",
+  "name": "KmMovies",
+  "version": 4,
+  "requiresResources": false
+}

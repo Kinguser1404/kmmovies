@@ -1,0 +1,22 @@
+[
+  {
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Kinguser1404/kmmovies",
+    "fileSize": 0,
+    "status": 1,
+    "language": "en",
+    "authors": [
+      "Cloudstream Developer"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 4,
+    "internalName": "KmMovies",
+    "description": "Cloudstream 3 extension scaffolded and repaired from KmMovies.cs3.",
+    "url": "https://raw.githubusercontent.com/Kinguser1404/kmmovies/builds/KmMovies.cs3",
+    "name": "KmMovies"
+  }
+]
