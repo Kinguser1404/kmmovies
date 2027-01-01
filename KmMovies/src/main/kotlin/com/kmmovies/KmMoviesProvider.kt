@@ -21,9 +21,9 @@ class KmMoviesProvider : MainAPI() {
         TvType.TvSeries
     )
 
-    override suspend fun getMainPage(page: Int, request: MainPageRequest): HomePageResponse {
+    override suspend fun getMainPage(page: Int, request: MainPageRequest): HomePageResponse? {
         // Implement site scraping selectors using app.get(mainUrl).document
-        return super.getMainPage(page, request)
+        return null
     }
 
     override suspend fun search(query: String): List<SearchResponse> {
