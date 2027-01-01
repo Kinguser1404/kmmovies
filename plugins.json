@@ -1,22 +1,23 @@
 [
-  {
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/Kinguser1404/kmmovies",
-    "fileSize": 0,
-    "status": 1,
-    "language": "en",
-    "authors": [
-      "Cloudstream Developer"
-    ],
-    "tvTypes": [
-      "Anime",
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 4,
-    "internalName": "KmMovies",
-    "description": "Cloudstream 3 extension scaffolded and repaired from KmMovies.cs3.",
-    "url": "https://raw.githubusercontent.com/Kinguser1404/kmmovies/builds/KmMovies.cs3",
-    "name": "KmMovies"
-  }
+    {
+        "fileHash": "sha256-02211cb7fdfdc31721bd7c4fe40a96cfed97b3c577f3671075b3b75a3a2ae44b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Kinguser1404/kmmovies",
+        "fileSize": 2965,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Cloudstream Developer"
+        ],
+        "tvTypes": [
+            "Anime",
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 4,
+        "internalName": "KmMovies",
+        "description": "Cloudstream 3 extension scaffolded and repaired from KmMovies.cs3.",
+        "url": "https://raw.githubusercontent.com/Kinguser1404/kmmovies/builds/KmMovies.cs3",
+        "name": "KmMovies"
+    }
 ]
