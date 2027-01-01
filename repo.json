@@ -1,0 +1,8 @@
+{
+  "name": "KmMovies Repository",
+  "description": "Cloudstream 3 extension scaffolded and repaired from KmMovies.cs3.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Kinguser1404/kmmovies/builds/plugins.json"
+  ]
+}
